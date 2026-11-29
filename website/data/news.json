@@ -1,23 +1,23 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "stories": [
     {
-      "headline": "Anthropic's Best Customers Spend 20 Times More Than the Rest. That's Why I'm Buying the Stock.",
-      "body": "Key PointsAnthropic's biggest growth opportunity may rest on adoption of its agentic AI models like Claude Code.",
-      "source": "Nasdaq",
-      "pub_date": "28 Nov 2026"
-    },
-    {
-      "headline": "The fintech graveyard is full of companies that grew too fast",
-      "body": "It’s extremely difficult to scale fraud controls at the same rate as customer growth. But the fintechs that fail to do it are leaving themselves vulnerable to the kind of attacks that can prove fatal to a young company.",
+      "headline": "Regulators shutter Indiana-based United Fidelity bank",
+      "body": "The $5.9 billion-of-asset firm’s failure marks the seventh this year and is estimated to cost the Deposit Insurance Fund roughly $1.83 billion, as the acquiring firm announced a $2.6 billion asset discount and no premium on acquiring United Fidelity’s deposits.",
       "source": "American Banker",
-      "pub_date": "27 Nov 2026"
+      "pub_date": "28 Nov 2026"
     },
     {
       "headline": "Semiconductor chips are the new oil. Here's why",
       "body": "Semiconductor exports overtook oil and gas for the first time in 2026, as the AI boom fueled chip demand.",
       "source": "CNBC Finance",
       "pub_date": "26 Nov 2026"
+    },
+    {
+      "headline": "The fintech graveyard is full of companies that grew too fast",
+      "body": "It’s extremely difficult to scale fraud controls at the same rate as customer growth. But the fintechs that fail to do it are leaving themselves vulnerable to the kind of attacks that can prove fatal to a young company.",
+      "source": "American Banker",
+      "pub_date": "27 Nov 2026"
     }
   ]
 }
