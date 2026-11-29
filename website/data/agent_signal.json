@@ -1,24 +1,24 @@
 {
   "agent": "lupine-watcher-v1",
-  "generated": "2026-11-28T21:12:12Z",
-  "rate": 0.858192,
-  "rate_date": "2026-11-28",
+  "generated": "2026-11-29T02:28:01Z",
+  "rate": 0.858155,
+  "rate_date": "2026-11-29",
   "fx_source": "open.er-api.com",
   "signal": "HOLD",
   "rationale": "Bottom 10% rate over 60 days. Wait for recovery.",
   "analysis": {
-    "rate": 0.85819,
+    "rate": 0.85816,
     "mean_60d": 0.89062,
     "mean_30d": 0.88149,
     "stdev_60d": 0.01631,
     "z_score": -1.99,
     "percentile_60d": 6.7,
-    "momentum_3d_pips": 31.1,
-    "momentum_7d_pips": 9.5,
+    "momentum_3d_pips": 30.7,
+    "momentum_7d_pips": 9.1,
     "history_n": 60
   },
   "news_signals": [],
-  "evidence_hash": "5d9f9479c268943a8c1df4addb9ecc1073a5b2f0ba5096cdb159ab62711f2521",
+  "evidence_hash": "fdcfd041973e12ad6de3b5c419dbb2b34454fa2a9c21c90c1755542c390948d8",
   "chain_valid": true,
-  "request_id": "watcher-2026-11-28-211212"
+  "request_id": "watcher-2026-11-29-022801"
 }
