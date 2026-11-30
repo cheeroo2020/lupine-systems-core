@@ -1,23 +1,23 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "stories": [
+    {
+      "headline": "Google Says Self-Improvement Driving AI Advances",
+      "body": "Google DeepMind’s new leader says the tech giant remains focused on artificial general intelligence (AGI). Koray Kavukcuoglu replaced DeepMind Co-Founder Demis Hassabis in August, and offered his comments on artificial intelligence advances in an interview Saturday (Nov. 28) with the Financial Times (FT). He said the company has found new “confidence and bullishness” after losing",
+      "source": "PYMNTS",
+      "pub_date": "30 Nov 2026"
+    },
+    {
+      "headline": "Indonesia Shares Poised To Open To The Upside On Monday",
+      "body": "(RTTNews) - The Indonesia stock market has moved higher in consecutive trading days, improving more than 140 points or 2.8 percent along the way. The Jakarta Composite Index now sits just shy of the 5,340-point plateau and it's got a solid lead again for Monday's trade.",
+      "source": "Nasdaq",
+      "pub_date": "30 Nov 2026"
+    },
     {
       "headline": "Regulators shutter Indiana-based United Fidelity bank",
       "body": "The $5.9 billion-of-asset firm’s failure marks the seventh this year and is estimated to cost the Deposit Insurance Fund roughly $1.83 billion, as the acquiring firm announced a $2.6 billion asset discount and no premium on acquiring United Fidelity’s deposits.",
       "source": "American Banker",
       "pub_date": "28 Nov 2026"
-    },
-    {
-      "headline": "Semiconductor chips are the new oil. Here's why",
-      "body": "Semiconductor exports overtook oil and gas for the first time in 2026, as the AI boom fueled chip demand.",
-      "source": "CNBC Finance",
-      "pub_date": "26 Nov 2026"
-    },
-    {
-      "headline": "The fintech graveyard is full of companies that grew too fast",
-      "body": "It’s extremely difficult to scale fraud controls at the same rate as customer growth. But the fintechs that fail to do it are leaving themselves vulnerable to the kind of attacks that can prove fatal to a young company.",
-      "source": "American Banker",
-      "pub_date": "27 Nov 2026"
     }
   ]
 }

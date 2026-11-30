@@ -239,3 +239,4 @@ No manual input needed. Fully automated.
 | [2026-11-27](./2026-11-27.md) | Legend Biotech: 3 Key Takeaways for Long-Term Investors |
 | [2026-11-28](./2026-11-28.md) | Anthropic's Best Customers Spend 20 Times More Than the Rest. That'… |
 | [2026-11-29](./2026-11-29.md) | Regulators shutter Indiana-based United Fidelity bank |
+| [2026-11-30](./2026-11-30.md) | Google Says Self-Improvement Driving AI Advances |
