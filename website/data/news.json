@@ -1,23 +1,23 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "stories": [
     {
-      "headline": "Google Says Self-Improvement Driving AI Advances",
-      "body": "Google DeepMind’s new leader says the tech giant remains focused on artificial general intelligence (AGI). Koray Kavukcuoglu replaced DeepMind Co-Founder Demis Hassabis in August, and offered his comments on artificial intelligence advances in an interview Saturday (Nov. 28) with the Financial Times (FT). He said the company has found new “confidence and bullishness” after losing",
-      "source": "PYMNTS",
-      "pub_date": "30 Nov 2026"
-    },
-    {
-      "headline": "Indonesia Shares Poised To Open To The Upside On Monday",
-      "body": "(RTTNews) - The Indonesia stock market has moved higher in consecutive trading days, improving more than 140 points or 2.8 percent along the way. The Jakarta Composite Index now sits just shy of the 5,340-point plateau and it's got a solid lead again for Monday's trade.",
+      "headline": "Move Over, Nvidia. This Top Wall Street Bank Thinks This Is the Best AI Stock To Buy Now",
+      "body": "Key PointsMorgan Stanley removed its \"top pick\" designation from Nvidia in November due to its stop-loss policy.",
       "source": "Nasdaq",
-      "pub_date": "30 Nov 2026"
+      "pub_date": "01 Dec 2026"
     },
     {
-      "headline": "Regulators shutter Indiana-based United Fidelity bank",
-      "body": "The $5.9 billion-of-asset firm’s failure marks the seventh this year and is estimated to cost the Deposit Insurance Fund roughly $1.83 billion, as the acquiring firm announced a $2.6 billion asset discount and no premium on acquiring United Fidelity’s deposits.",
+      "headline": "China restricts exports of humanoid robots — and underlying tech",
+      "body": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
+      "source": "CNBC Finance",
+      "pub_date": "01 Dec 2026"
+    },
+    {
+      "headline": "In Starling report, Bowman takes expansive view of VCS power",
+      "body": "The latest independent report on the central bank’s handling of the failure of Silicon Valley Bank explores the statutory authorities and limitations of the vice chair for supervision position.",
       "source": "American Banker",
-      "pub_date": "28 Nov 2026"
+      "pub_date": "30 Nov 2026"
     }
   ]
 }
