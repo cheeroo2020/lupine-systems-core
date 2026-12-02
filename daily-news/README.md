@@ -241,3 +241,4 @@ No manual input needed. Fully automated.
 | [2026-11-29](./2026-11-29.md) | Regulators shutter Indiana-based United Fidelity bank |
 | [2026-11-30](./2026-11-30.md) | Google Says Self-Improvement Driving AI Advances |
 | [2026-12-01](./2026-12-01.md) | Move Over, Nvidia. This Top Wall Street Bank Thinks This Is the Bes… |
+| [2026-12-02](./2026-12-02.md) | Asian Markets Trade Mixed |

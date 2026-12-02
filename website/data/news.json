@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "stories": [
     {
-      "headline": "Move Over, Nvidia. This Top Wall Street Bank Thinks This Is the Best AI Stock To Buy Now",
-      "body": "Key PointsMorgan Stanley removed its \"top pick\" designation from Nvidia in November due to its stop-loss policy.",
+      "headline": "Asian Markets Trade Mixed",
+      "body": "(RTTNews) - Asian stock markets are trading mixed on Wednesday, following the broadly positive cues from Wall Street overnight, with tech-heavy markets in South Korea and Japan continued to recover following the sell-off seen last month. A spike in cruder oil prices and the relat",
       "source": "Nasdaq",
-      "pub_date": "01 Dec 2026"
+      "pub_date": "02 Dec 2026"
+    },
+    {
+      "headline": "How Warren Buffett made his mark on banking",
+      "body": "The Oracle of Omaha’s investment decisions — which spanned from the early 1960s until after the 2008 financial crisis and beyond — played a major role in shaping the banking industry of today.",
+      "source": "American Banker",
+      "pub_date": "02 Dec 2026"
     },
     {
       "headline": "China restricts exports of humanoid robots — and underlying tech",
       "body": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
       "source": "CNBC Finance",
       "pub_date": "01 Dec 2026"
-    },
-    {
-      "headline": "In Starling report, Bowman takes expansive view of VCS power",
-      "body": "The latest independent report on the central bank’s handling of the failure of Silicon Valley Bank explores the statutory authorities and limitations of the vice chair for supervision position.",
-      "source": "American Banker",
-      "pub_date": "30 Nov 2026"
     }
   ]
 }
