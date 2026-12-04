@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "stories": [
     {
-      "headline": "Phreesia (PHR) Q3 2027 Earnings Call Transcript",
-      "body": "@media (max-width: 768px) { .image-container { width: 100% !important; float: none !important; margin: 0 0 1rem 0 !important; } } Image source: The Mo",
+      "headline": "Prediction: Ripple (XRP) Will Spike in 2027 for 1 Reason",
+      "body": "Key PointsInvestors should expect XRP to remain volatile.",
       "source": "Nasdaq",
-      "pub_date": "03 Dec 2026"
+      "pub_date": "04 Dec 2026"
     },
     {
-      "headline": "As FOMC voters rotate, uncertainty remains on some seats",
-      "body": "The ongoing vacancy atop the Federal Reserve Bank of Atlanta raises questions about who will be able to vote on the critical Federal Open Market Committee next year.",
-      "source": "American Banker",
-      "pub_date": "03 Dec 2026"
-    },
-    {
-      "headline": "B2C2 Secures New York BitLicense to Unlock Crypto Trading for Banks",
-      "body": "Digital asset firm B2C2 secured a virtual currency license, or BitLicense, in New York in November, according to the New York State Department of Financial Services’ (NYDFS) list of regulated entities. B2C2’s BitLicense opens the company’s services such as over-the-counter crypto trading to banks, hedge funds and other financial institutions in New York, CoinDesk reported",
+      "headline": "Quantum Risk Puts Banks’ Payment Partners Under Scrutiny",
+      "body": "Payment systems use public-key cryptography to establish secure connections and verify digital signatures. Advances in quantum computing may threaten to put some of the methods they rely on for both jobs at risk. The New York State Department of Financial Services issued a Dec. 3 advisory on transitioning to post-quantum cryptography that tells regulated firms",
       "source": "PYMNTS",
+      "pub_date": "04 Dec 2026"
+    },
+    {
+      "headline": "OCC gives banks green light to invest in fintechs via VCs",
+      "body": "The bank regulator issued an interpretive letter that gives banks a clear go-ahead on such investments, provided the fintechs align with their business.",
+      "source": "American Banker",
       "pub_date": "03 Dec 2026"
     }
   ]
