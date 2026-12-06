@@ -1,10 +1,16 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "stories": [
     {
-      "headline": "The Founder Who Turned a Bulletproof Banking Door Into a 140 Million Customer Empire — And Now He’s Coming for the U.S.",
-      "body": "In this episode of Motley Fool Hidden Gems Investing, Motley Fool contributor Matt Frankel talks with David Velez, founder and CEO of Nu Holdings, about:",
+      "headline": "Warren Buffett Warned That Many Companies Will Do Better Than Berkshire Hathaway in the Decades Ahead. Should You Still Buy the Stock?",
+      "body": "Key PointsWarren Buffett led Berkshire Hathaway to become a trillion-dollar conglomerate before retiring at the end of 2025.",
       "source": "Nasdaq",
+      "pub_date": "06 Dec 2026"
+    },
+    {
+      "headline": "Banker bonus pools grow 14% as Canadian firms expand in US",
+      "body": "Canadian banks are set to pay larger bonuses as investment bankers benefited from a surge of activity across traditional sectors such as mining and real estate as well as new growth areas like defense.",
+      "source": "American Banker",
       "pub_date": "05 Dec 2026"
     },
     {
@@ -12,12 +18,6 @@
       "body": "The FedNow® Service’s new cross-border transaction capabilities will become available to participating financial institutions on Jan. 4, Federal Reserve Financial Services (FRFS) said in a Friday (Dec. 4) press release. As PYMNTS reported Tuesday (Dec. 1), the Federal Reserve Board finalized a rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow Service, which is",
       "source": "PYMNTS",
       "pub_date": "05 Dec 2026"
-    },
-    {
-      "headline": "Regulators finalize management change in CAMELS ratings",
-      "body": "The revised interagency bank soundness rating system now aligns with agency-level changes to management oversight.",
-      "source": "American Banker",
-      "pub_date": "04 Dec 2026"
     }
   ]
 }
