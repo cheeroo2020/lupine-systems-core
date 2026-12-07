@@ -1,9 +1,15 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "stories": [
     {
-      "headline": "Warren Buffett Warned That Many Companies Will Do Better Than Berkshire Hathaway in the Decades Ahead. Should You Still Buy the Stock?",
-      "body": "Key PointsWarren Buffett led Berkshire Hathaway to become a trillion-dollar conglomerate before retiring at the end of 2025.",
+      "headline": "BIS Says $300 Billion Stablecoin Market Is Mostly Outside US",
+      "body": "New research shows that dollar stablecoins are held and used primarily outside the U.S. The study from the Bank for International Settlements (BIS), published Thursday (Dec. 3), shows that demand for these coins outside the U.S. is bolstering the American dollar while driving down short-term Treasury yields. The findings were flagged in a report by",
+      "source": "PYMNTS",
+      "pub_date": "07 Dec 2026"
+    },
+    {
+      "headline": "Malaysia Stock Market May Extend Losing Streak",
+      "body": "(RTTNews) - The Malaysia stock market has moved lower in four straight sessions, falling almost 30 points or 1.8 percent in that span. The Kuala Lumpur Composite Index now sits just above the 1,580-point plateau and it's got another weak lead for Monday's trade.",
       "source": "Nasdaq",
       "pub_date": "06 Dec 2026"
     },
@@ -11,12 +17,6 @@
       "headline": "Banker bonus pools grow 14% as Canadian firms expand in US",
       "body": "Canadian banks are set to pay larger bonuses as investment bankers benefited from a surge of activity across traditional sectors such as mining and real estate as well as new growth areas like defense.",
       "source": "American Banker",
-      "pub_date": "05 Dec 2026"
-    },
-    {
-      "headline": "FedNow’s Instant Cross-Border Payment Capabilities to Launch Jan. 4",
-      "body": "The FedNow® Service’s new cross-border transaction capabilities will become available to participating financial institutions on Jan. 4, Federal Reserve Financial Services (FRFS) said in a Friday (Dec. 4) press release. As PYMNTS reported Tuesday (Dec. 1), the Federal Reserve Board finalized a rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow Service, which is",
-      "source": "PYMNTS",
       "pub_date": "05 Dec 2026"
     }
   ]
