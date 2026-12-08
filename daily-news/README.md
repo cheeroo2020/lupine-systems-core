@@ -247,3 +247,4 @@ No manual input needed. Fully automated.
 | [2026-12-05](./2026-12-05.md) | The Founder Who Turned a Bulletproof Banking Door Into a 140 Millio… |
 | [2026-12-06](./2026-12-06.md) | Warren Buffett Warned That Many Companies Will Do Better Than Berks… |
 | [2026-12-07](./2026-12-07.md) | BIS Says $300 Billion Stablecoin Market Is Mostly Outside US |
+| [2026-12-08](./2026-12-08.md) | Why bank-based advisors struggle to hold on to client assets |
