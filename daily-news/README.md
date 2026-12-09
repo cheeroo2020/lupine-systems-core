@@ -248,3 +248,4 @@ No manual input needed. Fully automated.
 | [2026-12-06](./2026-12-06.md) | Warren Buffett Warned That Many Companies Will Do Better Than Berks… |
 | [2026-12-07](./2026-12-07.md) | BIS Says $300 Billion Stablecoin Market Is Mostly Outside US |
 | [2026-12-08](./2026-12-08.md) | Why bank-based advisors struggle to hold on to client assets |
+| [2026-12-09](./2026-12-09.md) | Citigroup To Meet FY26 View; Unveils Near-term, Medium-term Outlook |
