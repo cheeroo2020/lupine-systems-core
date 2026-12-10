@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-09T07:00:58Z",
-  "date": "2026-12-09",
-  "fx_rate": 0.850322,
+  "generated": "2026-12-10T07:01:06Z",
+  "date": "2026-12-10",
+  "fx_rate": 0.852342,
   "fx_source": "open.er-api.com",
   "amount": 500000,
   "corridor": "AUD/SGD",
@@ -210,9 +210,9 @@
           "time_hours": 36.0
         }
       ],
-      "evidence_hash": "471a1f03d615c94394db228fc44459e27e81a7723cf28e1c937af274482e9a64",
+      "evidence_hash": "d49bdb56050fdd7a63e75dd48e38b8243971d3b4844c1a25e3853133e4a5d594",
       "chain_valid": true,
-      "request_id": "755c68a1-16e3-49f4-9ef0-a2e710ab3fd1"
+      "request_id": "d1c39770-e32a-4c77-af81-919188de78a5"
     },
     "normal": {
       "selected": "Wise",
@@ -418,9 +418,9 @@
           "time_hours": 36.0
         }
       ],
-      "evidence_hash": "f7865a32e85c4d58934cd13603e677ae965b21f4e0bfddce6c5e563534fdcb56",
+      "evidence_hash": "05f3a1399f1dd35b8e10d57e16421f3921694fbd839606b0356b67d9b7569c05",
       "chain_valid": true,
-      "request_id": "8c100051-dad3-4016-8b36-c557c15c5f66"
+      "request_id": "d30130bf-52f6-4d08-8bea-f3410593a229"
     },
     "high": {
       "selected": "Wise",
@@ -626,9 +626,9 @@
           "time_hours": 48.0
         }
       ],
-      "evidence_hash": "d56cb9c5e16d1c990699fbfb0e0251a0cf1d9a48b1f2938ba59db236f1697f81",
+      "evidence_hash": "0146dee760d7a556195e4dc6c43b989da1160a996c11a12e71432cf4c400cd53",
       "chain_valid": true,
-      "request_id": "0a7ed332-7e4a-4046-90c8-55e18f3fde3b"
+      "request_id": "be35bfa2-c4ff-4c87-b637-3bbb0dbffa8b"
     },
     "critical": {
       "selected": "Wise",
@@ -834,9 +834,9 @@
           "time_hours": 48.0
         }
       ],
-      "evidence_hash": "07ed618c97055c336344ba234c86a7630ad2704bf845f28ff95ec7cef4d1b020",
+      "evidence_hash": "6572a5fd04977aff17674123dff10b740f3291156d8fa06d5c31e36fd7191e58",
       "chain_valid": true,
-      "request_id": "0c8181c2-bcff-43e8-bc59-76648ae103c0"
+      "request_id": "f93c37d2-b860-4f77-83d3-cf86861605c5"
     }
   }
 }

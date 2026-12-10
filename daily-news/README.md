@@ -249,3 +249,4 @@ No manual input needed. Fully automated.
 | [2026-12-07](./2026-12-07.md) | BIS Says $300 Billion Stablecoin Market Is Mostly Outside US |
 | [2026-12-08](./2026-12-08.md) | Why bank-based advisors struggle to hold on to client assets |
 | [2026-12-09](./2026-12-09.md) | Citigroup To Meet FY26 View; Unveils Near-term, Medium-term Outlook |
+| [2026-12-10](./2026-12-10.md) | Carl Zeiss Meditec Slips To Loss In FY26, Revenues Drop; Sees Signi… |
