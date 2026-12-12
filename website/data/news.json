@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "stories": [
     {
-      "headline": "The Road Ahead for CEO Jensen Huang Will Likely Be a \"Roller-Coaster Ride.\" Here's What a $7,000 Investment in Nvidia Stock Could Be Worth in 1 Year, According to Wall Street.",
-      "body": "Key PointsDuring the public hearing, members of the U.S. Senate Banking Committee grilled CEO Jensen Huang on a range of topics from his extramarital affairs to whether Nvidia chips were being illegally diverted to China.",
-      "source": "Nasdaq",
-      "pub_date": "10 Dec 2026"
-    },
-    {
-      "headline": "FDIC Clears Affirm to Build Its Own Bank",
-      "body": "Buy now, pay later (BNPL) provider Affirm will soon have an Affirm Bank subsidiary that will take deposits and originate loans, the company said in a Thursday (Dec. 10) press release. Affirm will begin establishing Affirm Bank now that the Federal Deposit Insurance Corporation (FDIC) approved the deposit insurance application for Affirm Bank, a proposed",
+      "headline": "OpenAI Introduces GPT-6.3 Astra That Can Perceive Motion and Sound",
+      "body": "OpenAI has introduced GPT-6.3 Astra, its new flagship model that is the company’s first to perceive motion and sound directly, according to a Friday (Dec. 11) press release. “This allows it to understand how speech, audio and action fit together, picking up on details that a transcript or still frames would miss,” OpenAI said in the release. GPT-6.3 Astra",
       "source": "PYMNTS",
-      "pub_date": "10 Dec 2026"
+      "pub_date": "11 Dec 2026"
     },
     {
-      "headline": "Hanmi is latest bank to rejigger low-yielding investments",
-      "body": "The Los Angeles-based company sold about $316 million of low-yielding investments, replacing them with a higher-yield pool that should boost its profitability in 2027.",
+      "headline": "American Banker discovered a cyberattack on Velera’s website",
+      "body": "Hundreds of pages on Velera's site targeted Juniper Payments and client portals. Velera says it has no evidence client data or portals were compromised.",
       "source": "American Banker",
-      "pub_date": "10 Dec 2026"
+      "pub_date": "11 Dec 2026"
+    },
+    {
+      "headline": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+      "body": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
+      "source": "CNBC Finance",
+      "pub_date": "09 Dec 2026"
     }
   ]
 }

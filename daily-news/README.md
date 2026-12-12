@@ -251,3 +251,4 @@ No manual input needed. Fully automated.
 | [2026-12-09](./2026-12-09.md) | Citigroup To Meet FY26 View; Unveils Near-term, Medium-term Outlook |
 | [2026-12-10](./2026-12-10.md) | Carl Zeiss Meditec Slips To Loss In FY26, Revenues Drop; Sees Signi… |
 | [2026-12-11](./2026-12-11.md) | The Road Ahead for CEO Jensen Huang Will Likely Be a "Roller-Coaste… |
+| [2026-12-12](./2026-12-12.md) | OpenAI Introduces GPT-6.3 Astra That Can Perceive Motion and Sound |
