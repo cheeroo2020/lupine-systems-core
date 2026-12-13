@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "stories": [
+    {
+      "headline": "These 4 Stocks Have Risen Since the Sell-Off Began. Here's What They Have in Common.",
+      "body": "Key PointsThe Trade Desk, IBM, Berkshire Hathaway, and Coca-Cola are all higher than they were when the S&P 500 peaked on Oct. 6.",
+      "source": "Nasdaq",
+      "pub_date": "13 Dec 2026"
+    },
+    {
+      "headline": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+      "body": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
+      "source": "CNBC Finance",
+      "pub_date": "12 Dec 2026"
+    },
     {
       "headline": "OpenAI Introduces GPT-6.3 Astra That Can Perceive Motion and Sound",
       "body": "OpenAI has introduced GPT-6.3 Astra, its new flagship model that is the company’s first to perceive motion and sound directly, according to a Friday (Dec. 11) press release. “This allows it to understand how speech, audio and action fit together, picking up on details that a transcript or still frames would miss,” OpenAI said in the release. GPT-6.3 Astra",
       "source": "PYMNTS",
       "pub_date": "11 Dec 2026"
-    },
-    {
-      "headline": "American Banker discovered a cyberattack on Velera’s website",
-      "body": "Hundreds of pages on Velera's site targeted Juniper Payments and client portals. Velera says it has no evidence client data or portals were compromised.",
-      "source": "American Banker",
-      "pub_date": "11 Dec 2026"
-    },
-    {
-      "headline": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-      "body": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
-      "source": "CNBC Finance",
-      "pub_date": "09 Dec 2026"
     }
   ]
 }
