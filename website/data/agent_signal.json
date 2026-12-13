@@ -1,6 +1,6 @@
 {
   "agent": "lupine-watcher-v1",
-  "generated": "2026-12-13T04:47:44Z",
+  "generated": "2026-12-13T20:12:12Z",
   "rate": 0.845972,
   "rate_date": "2026-12-13",
   "fx_source": "open.er-api.com",
@@ -26,5 +26,5 @@
   ],
   "evidence_hash": "d7d900b87aa35bf575acbc6425477d478778406f4e5916153cef4d779f3f2733",
   "chain_valid": true,
-  "request_id": "watcher-2026-12-13-044744"
+  "request_id": "watcher-2026-12-13-201212"
 }
