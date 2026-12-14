@@ -253,3 +253,4 @@ No manual input needed. Fully automated.
 | [2026-12-11](./2026-12-11.md) | The Road Ahead for CEO Jensen Huang Will Likely Be a "Roller-Coaste… |
 | [2026-12-12](./2026-12-12.md) | OpenAI Introduces GPT-6.3 Astra That Can Perceive Motion and Sound |
 | [2026-12-13](./2026-12-13.md) | These 4 Stocks Have Risen Since the Sell-Off Began. Here's What The… |
+| [2026-12-14](./2026-12-14.md) | Indian Shares Little Changed In Lackluster Trade Ahead Of Inflation… |

@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "stories": [
     {
-      "headline": "These 4 Stocks Have Risen Since the Sell-Off Began. Here's What They Have in Common.",
-      "body": "Key PointsThe Trade Desk, IBM, Berkshire Hathaway, and Coca-Cola are all higher than they were when the S&P 500 peaked on Oct. 6.",
+      "headline": "Indian Shares Little Changed In Lackluster Trade Ahead Of Inflation Data",
+      "body": "(RTTNews) - Indian shares were moving in a narrow range on Monday as oil prices steadied after tumbling nearly 6 percent to their lowest close since August on Friday amid rising concerns over a global supply glut.",
       "source": "Nasdaq",
-      "pub_date": "13 Dec 2026"
+      "pub_date": "14 Dec 2026"
+    },
+    {
+      "headline": "Banks Lobby to Prevent 10% Cap on Credit Card Interest",
+      "body": "American banks are reportedly banding to block a government cap on credit card interest rates. That’s because of the possibility of a bipartisan agreement between congressional Democrats and the Republican White House next year to impose at least a temporary cap, The Associated Press (AP) reported Sunday (Dec. 13). Against this backdrop, the banking sector",
+      "source": "PYMNTS",
+      "pub_date": "14 Dec 2026"
     },
     {
       "headline": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
       "body": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
       "source": "CNBC Finance",
       "pub_date": "12 Dec 2026"
-    },
-    {
-      "headline": "OpenAI Introduces GPT-6.3 Astra That Can Perceive Motion and Sound",
-      "body": "OpenAI has introduced GPT-6.3 Astra, its new flagship model that is the company’s first to perceive motion and sound directly, according to a Friday (Dec. 11) press release. “This allows it to understand how speech, audio and action fit together, picking up on details that a transcript or still frames would miss,” OpenAI said in the release. GPT-6.3 Astra",
-      "source": "PYMNTS",
-      "pub_date": "11 Dec 2026"
     }
   ]
 }
