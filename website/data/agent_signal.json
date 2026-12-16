@@ -1,24 +1,30 @@
 {
   "agent": "lupine-watcher-v1",
-  "generated": "2026-12-15T06:54:52Z",
-  "rate": 0.841956,
-  "rate_date": "2026-12-15",
+  "generated": "2026-12-16T03:03:45Z",
+  "rate": 0.837717,
+  "rate_date": "2026-12-16",
   "fx_source": "open.er-api.com",
   "signal": "HOLD",
   "rationale": "Bottom 10% rate over 60 days. Wait for recovery.",
   "analysis": {
-    "rate": 0.84196,
-    "mean_60d": 0.88006,
-    "mean_30d": 0.86476,
-    "stdev_60d": 0.01906,
-    "z_score": -2.0,
+    "rate": 0.83772,
+    "mean_60d": 0.87892,
+    "mean_30d": 0.86287,
+    "stdev_60d": 0.0195,
+    "z_score": -2.11,
     "percentile_60d": 0.0,
-    "momentum_3d_pips": -48.6,
-    "momentum_7d_pips": -76.5,
+    "momentum_3d_pips": -46.8,
+    "momentum_7d_pips": -99.7,
     "history_n": 60
   },
-  "news_signals": [],
-  "evidence_hash": "e77314e4d1b0ca06ba6419f9ab8200798812e73dae16687bc02c098bcd53842e",
+  "news_signals": [
+    {
+      "category": "bullish_aud",
+      "keyword": "rate hike",
+      "file": "2026-12-16"
+    }
+  ],
+  "evidence_hash": "6d2cacd071a55ac98429b0f198ebb63a886865cdc1418afddd982c8effd670a8",
   "chain_valid": true,
-  "request_id": "watcher-2026-12-15-065452"
+  "request_id": "watcher-2026-12-16-030345"
 }
