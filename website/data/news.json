@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "stories": [
     {
-      "headline": "Five issues banks should watch for in a post-Basel world",
-      "body": "After nearly a decade of waiting, banks have some degree of capital clarity. But the new risk-based framework raises a new set of questions.",
+      "headline": "Banking Regulators Tell Senate Deposits Are Safe Despite AI and Quantum Threats",
+      "body": "U.S. banking regulators told a Senate committee Tuesday (Dec. 15) that Americans’ money is safe from cyberattacks even as banks are racing to upgrade their systems to counter the threat posed by advances in artificial intelligence and quantum computing, Reuters reported Tuesday. During testimony before the Senate Banking Committee, in response to a question, Comptroller",
+      "source": "PYMNTS",
+      "pub_date": "16 Dec 2026"
+    },
+    {
+      "headline": "How 2026 challenged banks’ embrace of AI",
+      "body": "In 2026, AI faced an onslaught of negative headlines: The aftermath of its buildout might cripple the economy; its data centers were politically toxic; its bots might kill off the human race. These developments complicated — but didn’t end — banks’ embrace of the technology.",
       "source": "American Banker",
-      "pub_date": "15 Dec 2026"
+      "pub_date": "16 Dec 2026"
     },
     {
-      "headline": "Billionaire Mark Cuban Says Crypto Has Failed to Deliver On Its Original Promise. Here's Why He's Right.",
-      "body": "Key PointsMark Cuban has substantially reduced his cryptocurrency holdings.",
-      "source": "Nasdaq",
-      "pub_date": "15 Dec 2026"
-    },
-    {
-      "headline": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
-      "body": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
+      "headline": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+      "body": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
       "source": "CNBC Finance",
-      "pub_date": "12 Dec 2026"
+      "pub_date": "15 Dec 2026"
     }
   ]
 }

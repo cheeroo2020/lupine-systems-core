@@ -255,3 +255,4 @@ No manual input needed. Fully automated.
 | [2026-12-13](./2026-12-13.md) | These 4 Stocks Have Risen Since the Sell-Off Began. Here's What The… |
 | [2026-12-14](./2026-12-14.md) | Indian Shares Little Changed In Lackluster Trade Ahead Of Inflation… |
 | [2026-12-15](./2026-12-15.md) | Five issues banks should watch for in a post-Basel world |
+| [2026-12-16](./2026-12-16.md) | Banking Regulators Tell Senate Deposits Are Safe Despite AI and Qua… |
