@@ -256,3 +256,4 @@ No manual input needed. Fully automated.
 | [2026-12-14](./2026-12-14.md) | Indian Shares Little Changed In Lackluster Trade Ahead Of Inflation… |
 | [2026-12-15](./2026-12-15.md) | Five issues banks should watch for in a post-Basel world |
 | [2026-12-16](./2026-12-16.md) | Banking Regulators Tell Senate Deposits Are Safe Despite AI and Qua… |
+| [2026-12-17](./2026-12-17.md) | 4 Financial Stocks to Buy That Are Up More Than 10% Since the Stock… |
