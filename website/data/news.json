@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "stories": [
     {
-      "headline": "4 Financial Stocks to Buy That Are Up More Than 10% Since the Stock Market Peaked in October",
-      "body": "Key PointsThree of the titles are well known to most investors.",
-      "source": "Nasdaq",
-      "pub_date": "17 Dec 2026"
-    },
-    {
-      "headline": "The five biggest bank M&A deals of 2026",
-      "body": "This year’s merger deals, which stalled after the start of the Iran war, included the acquisition of Webster Financial by Spanish banking giant Banco Santander.",
+      "headline": "Crediting AI, Ramp raises additional $3 billion",
+      "body": "The rapidly growing spend-management fintech now says it’s valued at $78 billion as businesses seek AI-based payment services.",
       "source": "American Banker",
       "pub_date": "17 Dec 2026"
     },
     {
-      "headline": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-      "body": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
+      "headline": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+      "body": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
       "source": "CNBC Finance",
-      "pub_date": "16 Dec 2026"
+      "pub_date": "17 Dec 2026"
+    },
+    {
+      "headline": "Bank stocks mount recovery, but ‘choppiness’ expected",
+      "body": "Bank stocks, which suffered steep losses over the past two weeks, rose Thursday. But investors remain concerned about interest rate hikes, cybersecurity risks and political and regulatory uncertainty.",
+      "source": "American Banker",
+      "pub_date": "17 Dec 2026"
     }
   ]
 }
