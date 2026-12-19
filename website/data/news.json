@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "stories": [
     {
-      "headline": "Crediting AI, Ramp raises additional $3 billion",
-      "body": "The rapidly growing spend-management fintech now says it’s valued at $78 billion as businesses seek AI-based payment services.",
-      "source": "American Banker",
-      "pub_date": "17 Dec 2026"
-    },
-    {
-      "headline": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-      "body": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
+      "headline": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+      "body": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
       "source": "CNBC Finance",
-      "pub_date": "17 Dec 2026"
+      "pub_date": "18 Dec 2026"
     },
     {
-      "headline": "Bank stocks mount recovery, but ‘choppiness’ expected",
-      "body": "Bank stocks, which suffered steep losses over the past two weeks, rose Thursday. But investors remain concerned about interest rate hikes, cybersecurity risks and political and regulatory uncertainty.",
+      "headline": "Byline strikes another Chicago-area bank deal",
+      "body": "The Windy City lender's planned acquisition of F.N.B.C. of La Grange comes less than three months after it announced plans to buy Illinois State Bancorp.",
       "source": "American Banker",
-      "pub_date": "17 Dec 2026"
+      "pub_date": "18 Dec 2026"
+    },
+    {
+      "headline": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+      "body": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+      "source": "CNBC Finance",
+      "pub_date": "18 Dec 2026"
     }
   ]
 }
