@@ -1,6 +1,6 @@
 {
   "agent": "lupine-watcher-v1",
-  "generated": "2026-12-19T02:27:39Z",
+  "generated": "2026-12-19T08:24:57Z",
   "rate": 0.841719,
   "rate_date": "2026-12-19",
   "fx_source": "open.er-api.com",
@@ -22,14 +22,9 @@
       "category": "bullish_aud",
       "keyword": "rate hike",
       "file": "2026-12-18"
-    },
-    {
-      "category": "bullish_aud",
-      "keyword": "rate hike",
-      "file": "2026-12-16"
     }
   ],
-  "evidence_hash": "0471954ca2517b770a32a8dd93d12554d9e080832906e0f6daa13a28de59ccbe",
+  "evidence_hash": "32ac8afe517b916f4b8cdd7257bc345d31be952232857e847faedb9923a28b04",
   "chain_valid": true,
-  "request_id": "watcher-2026-12-19-022739"
+  "request_id": "watcher-2026-12-19-082457"
 }
