@@ -260,3 +260,4 @@ No manual input needed. Fully automated.
 | [2026-12-18](./2026-12-18.md) | Crediting AI, Ramp raises additional $3 billion |
 | [2026-12-19](./2026-12-19.md) | U.S. soldier convicted of wire fraud in Polymarket bets case over M… |
 | [2026-12-20](./2026-12-20.md) | U.S. soldier convicted of wire fraud in Polymarket bets case over M… |
+| [2026-12-21](./2026-12-21.md) | U.S. soldier convicted of wire fraud in Polymarket bets case over M… |
