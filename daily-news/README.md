@@ -261,3 +261,4 @@ No manual input needed. Fully automated.
 | [2026-12-19](./2026-12-19.md) | U.S. soldier convicted of wire fraud in Polymarket bets case over M… |
 | [2026-12-20](./2026-12-20.md) | U.S. soldier convicted of wire fraud in Polymarket bets case over M… |
 | [2026-12-21](./2026-12-21.md) | U.S. soldier convicted of wire fraud in Polymarket bets case over M… |
+| [2026-12-22](./2026-12-22.md) | Big AI Budgets Miss Returns Without Deep Workflow Integration |

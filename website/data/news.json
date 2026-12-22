@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "stories": [
     {
-      "headline": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-      "body": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
-      "source": "CNBC Finance",
-      "pub_date": "19 Dec 2026"
+      "headline": "Big AI Budgets Miss Returns Without Deep Workflow Integration",
+      "body": "Large enterprises face a stark payoff gap as artificial intelligence budgets climb, with spending alone failing to guarantee measurable returns across billion-dollar operations. According to the September edition of PYMNTS Intelligence’s “The Enterprise AI Benchmark Report,” 93% of U.S. enterprises that have embedded AI into three or more core business functions report seeing a return",
+      "source": "PYMNTS",
+      "pub_date": "22 Dec 2026"
     },
     {
-      "headline": "Byline strikes another Chicago-area bank deal",
-      "body": "The Windy City lender's planned acquisition of F.N.B.C. of La Grange comes less than three months after it announced plans to buy Illinois State Bancorp.",
+      "headline": "Small businesses are betting against their own losses. Here’s how it could pay off",
+      "body": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
+      "source": "CNBC Finance",
+      "pub_date": "22 Dec 2026"
+    },
+    {
+      "headline": "Cyberattacks could help drive the case for more bank M&A",
+      "body": "Amid the recent uptick in cyber incidents, the upward pressure of cyber-related costs may help spur more bank deals in the new year, according to some analysts.",
       "source": "American Banker",
-      "pub_date": "18 Dec 2026"
-    },
-    {
-      "headline": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-      "body": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
-      "source": "CNBC Finance",
-      "pub_date": "18 Dec 2026"
+      "pub_date": "22 Dec 2026"
     }
   ]
 }
