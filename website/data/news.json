@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "stories": [
     {
-      "headline": "Stripe-owned Bridge gets final approval for trust charter",
-      "body": "The stablecoin firm can now open a national trust bank subsidiary after meeting conditions laid out by the OCC earlier this year.",
+      "headline": "MoneyGram hit with $5 million fine for cybersecurity lapses",
+      "body": "The money transmitter company entered a consent order with the NYDFS for violating cybersecurity regulations due to a 2024 data breach incident.",
       "source": "American Banker",
-      "pub_date": "22 Dec 2026"
+      "pub_date": "23 Dec 2026"
     },
     {
-      "headline": "Small businesses are betting against their own losses. Here’s how it could pay off",
-      "body": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
+      "headline": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+      "body": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
       "source": "CNBC Finance",
-      "pub_date": "22 Dec 2026"
+      "pub_date": "23 Dec 2026"
     },
     {
-      "headline": "Truist HR head is latest exec to depart amid Lyons’ revamp",
-      "body": "Kimberly Moore-Wright, Truist’s chief human resources officer since 2019, is leaving the regional bank, which is undergoing big changes under new CEO Mike Lyons.",
+      "headline": "De novo banks grabbed more attention in 2026",
+      "body": "New bank opening hit double digits for the first time since 2022, as regulators and lawmakers eyed reforms aimed at generating even more activity.",
       "source": "American Banker",
-      "pub_date": "22 Dec 2026"
+      "pub_date": "23 Dec 2026"
     }
   ]
 }
