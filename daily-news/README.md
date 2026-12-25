@@ -264,3 +264,4 @@ No manual input needed. Fully automated.
 | [2026-12-22](./2026-12-22.md) | Big AI Budgets Miss Returns Without Deep Workflow Integration |
 | [2026-12-23](./2026-12-23.md) | Stripe-owned Bridge gets final approval for trust charter |
 | [2026-12-24](./2026-12-24.md) | MoneyGram hit with $5 million fine for cybersecurity lapses |
+| [2026-12-25](./2026-12-25.md) | UMB secures approval for Northern California community bank |
