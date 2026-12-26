@@ -265,3 +265,4 @@ No manual input needed. Fully automated.
 | [2026-12-23](./2026-12-23.md) | Stripe-owned Bridge gets final approval for trust charter |
 | [2026-12-24](./2026-12-24.md) | MoneyGram hit with $5 million fine for cybersecurity lapses |
 | [2026-12-25](./2026-12-25.md) | UMB secures approval for Northern California community bank |
+| [2026-12-26](./2026-12-26.md) | With more Epstein files coming, banks need to do some soul-searching |
