@@ -1,24 +1,24 @@
 {
   "agent": "lupine-watcher-v1",
-  "generated": "2026-12-25T20:45:10Z",
-  "rate": 0.846855,
-  "rate_date": "2026-12-25",
+  "generated": "2026-12-26T01:28:56Z",
+  "rate": 0.847269,
+  "rate_date": "2026-12-26",
   "fx_source": "open.er-api.com",
   "signal": "NEUTRAL",
   "rationale": "Rate within 1\u03c3 of 60-day mean. No actionable edge.",
   "analysis": {
-    "rate": 0.84686,
+    "rate": 0.84727,
     "mean_60d": 0.87263,
     "mean_30d": 0.85293,
     "stdev_60d": 0.02157,
-    "z_score": -1.19,
+    "z_score": -1.18,
     "percentile_60d": 16.7,
-    "momentum_3d_pips": 11.9,
-    "momentum_7d_pips": 47.5,
+    "momentum_3d_pips": 16.1,
+    "momentum_7d_pips": 51.7,
     "history_n": 60
   },
   "news_signals": [],
-  "evidence_hash": "25924d0b356861a64cce3ae8106bbc055b52a4020437283c1dbe2aa563193388",
+  "evidence_hash": "7462b71c71bae48a21bdb9aa3d0de081273e2b22f56b6907350162854d237491",
   "chain_valid": true,
-  "request_id": "watcher-2026-12-25-204510"
+  "request_id": "watcher-2026-12-26-012856"
 }
