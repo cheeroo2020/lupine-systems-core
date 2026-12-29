@@ -268,3 +268,4 @@ No manual input needed. Fully automated.
 | [2026-12-26](./2026-12-26.md) | With more Epstein files coming, banks need to do some soul-searching |
 | [2026-12-27](./2026-12-27.md) | With more Epstein files coming, banks need to do some soul-searching |
 | [2026-12-28](./2026-12-28.md) | With more Epstein files coming, banks need to do some soul-searching |
+| [2026-12-29](./2026-12-29.md) | Did these 26 people actually change banking in 2026? |
