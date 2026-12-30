@@ -269,3 +269,4 @@ No manual input needed. Fully automated.
 | [2026-12-27](./2026-12-27.md) | With more Epstein files coming, banks need to do some soul-searching |
 | [2026-12-28](./2026-12-28.md) | With more Epstein files coming, banks need to do some soul-searching |
 | [2026-12-29](./2026-12-29.md) | Did these 26 people actually change banking in 2026? |
+| [2026-12-30](./2026-12-30.md) | Stablecoins’ 2027 Growth Market Is the Cost of Trust |
