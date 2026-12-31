@@ -3,32 +3,32 @@
   "what": "disagreement between published values, collected in one run",
   "caveat": "not aligned to a common instant: sources report a date, not a fixing time, and publish on different schedules. Dispersion may reflect publication timing rather than price. Rows before 2026-10-16 carry the earlier 'same instant' wording; the observations are unchanged, the description was wrong.",
   "pair": "AUD/SGD",
-  "observations": 961,
-  "observations_with_dispersion": 961,
+  "observations": 962,
+  "observations_with_dispersion": 962,
   "first": "2026-08-03T02:48:39+00:00",
-  "last": "2026-12-30T23:53:32+00:00",
+  "last": "2026-12-31T07:03:38+00:00",
   "source_extremes": {
     "open.er-api.com": {
       "highest": 262,
       "lowest": 314
     },
     "jsdelivr currency-api": {
-      "highest": 363,
+      "highest": 364,
       "lowest": 355
     },
     "Frankfurter (ECB)": {
       "highest": 336,
-      "lowest": 292
+      "lowest": 293
     }
   },
-  "generated": "2026-12-30T23:53:33+00:00",
+  "generated": "2026-12-31T07:03:39+00:00",
   "dispersion_bps": {
-    "mean": 19.026,
-    "median": 15.38,
+    "mean": 19.027,
+    "median": 15.4,
     "min": 0.13,
     "max": 157.81,
-    "stdev": 15.18
+    "stdev": 15.172
   },
   "citable": true,
-  "citation_note": "961 observations. Sufficient to quote a range."
+  "citation_note": "962 observations. Sufficient to quote a range."
 }
