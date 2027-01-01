@@ -353,3 +353,4 @@ The live rate is embedded in the evidence chain and recorded in each daily file 
 | [2026-12-29](./2026-12-29.md) | ✅ PASSED | 36/14 | 1 AUD = 0.845742 SGD |
 | [2026-12-30](./2026-12-30.md) | ✅ PASSED | 36/14 | 1 AUD = 0.845985 SGD |
 | [2026-12-31](./2026-12-31.md) | ✅ PASSED | 36/14 | 1 AUD = 0.843212 SGD |
+| [2027-01-01](./2027-01-01.md) | ✅ PASSED | 36/14 | 1 AUD = 0.844727 SGD |

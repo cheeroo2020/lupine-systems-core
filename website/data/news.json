@@ -1,9 +1,15 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "stories": [
     {
-      "headline": "Prediction Markets Eye Idle Users, Data Business for 2027 Growth",
-      "body": "The most important prediction market customers in 2027 could be the users who have never bought an event contract. At least, not yet. For all the attention paid to the extraordinary growth of platforms like Kalshi and Polymarket in 2026, trading volume captures only one side of the emerging industry’s commercial proposition. The other is",
+      "headline": "Five regulatory lawsuits banks should watch in 2027",
+      "body": "Judges are set to rule on a number of lawsuits in 2027 concerning critical banking issues, including the issuance of national trust charters, state-level laws on swipe fees and beneficial ownership reporting requirements.",
+      "source": "American Banker",
+      "pub_date": "01 Jan 2027"
+    },
+    {
+      "headline": "Florida Tells Local Governments to Accept Electronic Payments",
+      "body": "In Florida, electronic payments are about to literally become the law of the land. Starting Jan. 1, a new law requires local governments in the sunshine state to accept electronic payments, and to allow constituents to make payments online. PYMNTS explored some of the difficulties involved in local government payments in a recent interview with",
       "source": "PYMNTS",
       "pub_date": "31 Dec 2026"
     },
@@ -11,12 +17,6 @@
       "headline": "Prediction market traders are split on rate outlook for 2027",
       "body": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
       "source": "CNBC Finance",
-      "pub_date": "30 Dec 2026"
-    },
-    {
-      "headline": "New Senate Banking Democrats signal aggressive stance",
-      "body": "High profile Democrats from the last campaign cycle including incoming Sens. Abdul El Sayed and James Talarico will join the panel.",
-      "source": "American Banker",
       "pub_date": "30 Dec 2026"
     }
   ]
