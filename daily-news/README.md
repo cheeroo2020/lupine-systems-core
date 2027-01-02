@@ -272,3 +272,4 @@ No manual input needed. Fully automated.
 | [2026-12-30](./2026-12-30.md) | Stablecoins’ 2027 Growth Market Is the Cost of Trust |
 | [2026-12-31](./2026-12-31.md) | Prediction Markets Eye Idle Users, Data Business for 2027 Growth |
 | [2027-01-01](./2027-01-01.md) | Five regulatory lawsuits banks should watch in 2027 |
+| [2027-01-02](./2027-01-02.md) | An AI agent wants to move money. Who gave it permission? |

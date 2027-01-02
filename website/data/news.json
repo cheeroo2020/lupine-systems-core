@@ -1,23 +1,23 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "stories": [
     {
-      "headline": "Five regulatory lawsuits banks should watch in 2027",
-      "body": "Judges are set to rule on a number of lawsuits in 2027 concerning critical banking issues, including the issuance of national trust charters, state-level laws on swipe fees and beneficial ownership reporting requirements.",
+      "headline": "An AI agent wants to move money. Who gave it permission?",
+      "body": "The financial services industry needs a common protocol for assessing the validity of actions taken by AI agents supposedly transacting on behalf of consumers. The current system isn’t up to the task.",
       "source": "American Banker",
       "pub_date": "01 Jan 2027"
-    },
-    {
-      "headline": "Florida Tells Local Governments to Accept Electronic Payments",
-      "body": "In Florida, electronic payments are about to literally become the law of the land. Starting Jan. 1, a new law requires local governments in the sunshine state to accept electronic payments, and to allow constituents to make payments online. PYMNTS explored some of the difficulties involved in local government payments in a recent interview with",
-      "source": "PYMNTS",
-      "pub_date": "31 Dec 2026"
     },
     {
       "headline": "Prediction market traders are split on rate outlook for 2027",
       "body": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
       "source": "CNBC Finance",
       "pub_date": "30 Dec 2026"
+    },
+    {
+      "headline": "Five regulatory lawsuits banks should watch in 2027",
+      "body": "Judges are set to rule on a number of lawsuits in 2027 concerning critical banking issues, including the issuance of national trust charters, state-level laws on swipe fees and beneficial ownership reporting requirements.",
+      "source": "American Banker",
+      "pub_date": "01 Jan 2027"
     }
   ]
 }

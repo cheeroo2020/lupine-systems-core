@@ -1,85 +1,51 @@
 {
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "corridor": "AUD/SGD",
   "amount": 500000,
-  "n_days": 85,
+  "n_days": 84,
   "rate_range": {
     "min": 0.83382,
     "max": 0.91353
   },
   "summary": {
     "low": {
-      "total_saving_aud": 936700.0,
+      "total_saving_aud": 925680.0,
       "avg_saving_per_transfer": 11020.0,
-      "bank_total_cost_aud": 1064200.0,
-      "n_days": 85,
+      "bank_total_cost_aud": 1051680.0,
+      "n_days": 84,
       "provider_wins": {
-        "Airwallex": 85
+        "Airwallex": 84
       }
     },
     "normal": {
-      "total_saving_aud": 872950.0,
+      "total_saving_aud": 862680.0,
       "avg_saving_per_transfer": 10270.0,
-      "bank_total_cost_aud": 1064200.0,
-      "n_days": 85,
+      "bank_total_cost_aud": 1051680.0,
+      "n_days": 84,
       "provider_wins": {
-        "Wise": 85
+        "Wise": 84
       }
     },
     "high": {
-      "total_saving_aud": 872950.0,
+      "total_saving_aud": 862680.0,
       "avg_saving_per_transfer": 10270.0,
-      "bank_total_cost_aud": 1064200.0,
-      "n_days": 85,
+      "bank_total_cost_aud": 1051680.0,
+      "n_days": 84,
       "provider_wins": {
-        "Wise": 85
+        "Wise": 84
       }
     },
     "critical": {
-      "total_saving_aud": 872950.0,
+      "total_saving_aud": 862680.0,
       "avg_saving_per_transfer": 10270.0,
-      "bank_total_cost_aud": 1064200.0,
-      "n_days": 85,
+      "bank_total_cost_aud": 1051680.0,
+      "n_days": 84,
       "provider_wins": {
-        "Wise": 85
+        "Wise": 84
       }
     }
   },
   "days": [
-    {
-      "date": "2026-09-03",
-      "rate": 0.91193,
-      "decisions": {
-        "low": {
-          "selected": "Airwallex",
-          "cost_bps": 30.0,
-          "composite": 0.901,
-          "saving_aud": 11020.0,
-          "bank_cost": 12520.0
-        },
-        "normal": {
-          "selected": "Wise",
-          "cost_bps": 45.0,
-          "composite": 0.912,
-          "saving_aud": 10270.0,
-          "bank_cost": 12520.0
-        },
-        "high": {
-          "selected": "Wise",
-          "cost_bps": 45.0,
-          "composite": 0.945,
-          "saving_aud": 10270.0,
-          "bank_cost": 12520.0
-        },
-        "critical": {
-          "selected": "Wise",
-          "cost_bps": 45.0,
-          "composite": 0.961,
-          "saving_aud": 10270.0,
-          "bank_cost": 12520.0
-        }
-      }
-    },
     {
       "date": "2026-09-04",
       "rate": 0.91261,
